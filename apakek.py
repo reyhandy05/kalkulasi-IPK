@@ -12,12 +12,6 @@ def ubah_ke_bobot(nilai):
 
 
 while True:
-    nama = input("Nama siswa: ").strip()
-    if nama.isalpha() or " " in nama:
-        break
-    print("Error: Nama harus berupa huruf/teks, tidak boleh angka!")
-
-while True:
     try:
         jumlah_semester = int(input("Jumlah semester: "))
         if jumlah_semester > 0:
@@ -60,7 +54,6 @@ for smt in range(1, jumlah_semester + 1):
 ipk = sum(daftar_ips) / len(daftar_ips)
 
 print("\n==============================")
-print("Nama Siswa :", nama)
 print("IPK Akhir  :", round(ipk, 2))
 
 if ipk == 4:
