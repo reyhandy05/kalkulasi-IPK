@@ -21,10 +21,10 @@ while True:
         print("Error: Input semester harus berupa angka!")
 
 
-def input_nilai(matpel):
+def input_nilai(mapel):
     while True:
         try:
-            val = int(input(f"Nilai {matpel}: "))
+            val = int(input(f"Nilai {mapel}: "))
             if 0 <= val <= 100:
                 return val
             print("Error: Nilai harus antara 0 - 100!")
@@ -33,7 +33,6 @@ def input_nilai(matpel):
 
 
 daftar_ips = []
-
 for smt in range(1, jumlah_semester + 1):
     print(f"\n SEMESTER {smt} ")
     tkj = input_nilai("TKJ")
@@ -53,8 +52,7 @@ for smt in range(1, jumlah_semester + 1):
 
 ipk = sum(daftar_ips) / len(daftar_ips)
 
-print("\n==============================")
-print("IPK Akhir  :", round(ipk, 2))
+print("IPK:", round(ipk, 2))
 
 if ipk == 4:
     print("Status: Super Jenius!")
